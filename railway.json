@@ -1,0 +1,6 @@
+{
+    "$schema": "https://railway.app/railway.schema_json",
+    "build": {
+        "builder": "DOCKERFILE"
+    }
+}
